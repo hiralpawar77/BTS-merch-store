@@ -1,0 +1,279 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f7eaff;
+}
+
+
+nav {
+    background: #7729b7;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    border-bottom: 2px solid white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+
+.hero {
+    position: relative;
+    height: 90vh;
+    background: url("images/0d26ac86925ecd1fad7976780d2ffe0e.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+} 
+
+.hero-text {
+    position: relative;
+    color: white;
+    z-index: 1;
+}
+
+.hero-text h1 {
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.hero-text p {
+    font-size:18px;
+    max-width:600px;
+    margin: auto;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: white;
+    color: #6a0dad;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.btn {
+    background: #5b0ea3;
+    padding: 12px 25px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.btn hover {
+    background-color: #6a0dad;
+}
+
+.page-title {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    padding: 40px;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.price {
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.card button {
+    background: #7729b7;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.about {
+    padding: 40px;
+}
+
+.contact-form {
+    width: 50%;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.contact-form button {
+    background: #7729b7;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    width: 100%;
+}
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+    background: #f6eaff;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    width: 220px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.feature-card h3 {
+    margin-top: 10px;
+}
+
+footer {
+    background: #6a0dad;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.thankyou-body {
+    height: 100vh;
+    background: linear-gradient(135deg, #6a0dad, #9b59b6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.thankyou-box {
+    background: white;
+    padding: 40px 50px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.checkmark {
+    font-size: 60px;
+    color: #6a0dad;
+    margin-bottom: 15px;
+    animation: pop 0.6s ease;
+}
+
+.thankyou-box h1 {
+    color: #6a0dad;
+    margin-bottom: 10px;
+}
+
+.thankyou-box p {
+    color: #444;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.home-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #6a0dad;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.home-btn:hover {
+    background: #4b0082;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pop {
+    0% { transform: scale(0.6); }
+    60% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}

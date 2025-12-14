@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact | BTS Merch Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <nav>
+    <div class="logo">
+        <img src="images/e5b817423f8691b68e180a983767d413.jpg" alt="BTS Logo">
+        <span>BTS MERCH</span>
+    </div>
+
+    <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+    <h2 class="page-title">Contact / Order Form</h2>
+
+    <form class="contact-form" action="thankyou.html">
+
+    <label>Name:</label>
+    <input type="text" name="name" required>
+
+    <label>Email:</label>
+    <input type="email" name="email" required>
+
+    <label>Mobile Number:</label>
+    <input type="tel" name="mobile" pattern="[0-9]{10}" required>
+
+    <label>Select Product:</label>
+    <select name="product" required>
+         <option>BTS 'LOVE YOURSELF' themed T-Shirt</option>
+         <option>BT21 Plushies Set of 7</option>
+         <option>BTS Proof Album (Standard Edition)</option>
+         <option>BTS Black Swan Poster</option>
+         <option>BT21 Plush keyrings Set of 7</option>
+         <option>Jimin (BTS) 'Muse' Album Set</option>
+         <option>Jungkook (BTS) 'GOLDEN' Album Set</option>
+         <option>Agust D (BTS) 'D-DAY' Album Set</option>
+         <option>LOVE YOURSELF 轉 'Tear' Album</option>
+         <option>RM (BTS) 'Indigo' Album Set</option>
+         <option>Jin (BTS) 'Astronaut' Album Set</option>
+         <option>V (BTS) 'Layover' Album Set</option>
+         <option>J-Hope (BTS) 'Jack In The Box' (HOPE Edition)</option>
+         <option>BTS Map Of The Soul:7 Album</option>
+         <option> BTS Map Of The Soul:PERSONA Album</option>
+         <option>Jimin (BTS) 'FACE' Album Set</option>
+    </select>
+
+    <label>Quantity:</label>
+    <input type="number" name="quantity" min="1" max="10" required>
+
+    <label>Address:</label>
+    <textarea name="address" rows="4" required></textarea>
+
+    <button type="submit">Submit</button>
+
+    <input type="hidden" name="_next" value="thankyou.html">
+    <input type="hidden" name="_captcha" value="false">
+
+</form>
